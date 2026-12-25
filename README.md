@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">Hi, I am Sivamukesh 👋</h1>
 
-<!--
-**sivamukesh-vs/sivamukesh-vs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 I code in
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://skillicons.dev/icons?i=py"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 📈 LeetCode stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/SivaMukeshVS/"><img height="170" src="![LeetCode Stats](https://leetcard.jacoblin.cool/SivaMukeshVS?theme=dark&font=Abhaya%20Libre)" /></a>
+</p>
+
+
+### 🤝 Let us connect
+<p>
+  <a href="https://www.linkedin.com/in/sivamukesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
